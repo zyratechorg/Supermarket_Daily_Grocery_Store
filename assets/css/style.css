@@ -69,6 +69,16 @@
   color: var(--color-text-main);
 }
 
+/* Fix for Hero Section text color on light backgrounds in Dark Mode */
+[data-theme="dark"] .hero-light-bg .text-dark,
+[data-theme="dark"] .hero-light-bg h1,
+[data-theme="dark"] .hero-light-bg h2,
+[data-theme="dark"] .hero-light-bg h3,
+[data-theme="dark"] .hero-light-bg p,
+[data-theme="dark"] .hero-light-bg span {
+  color: #172033 !important;
+}
+
 /* ==========================================================================
    RESET & BASE
    ========================================================================== */
