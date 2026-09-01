@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RubyBasket | Home</title>
+    <title>DailyGrocery | Home</title>
     <meta name="description" content="Your premium neighborhood supermarket and online grocery ordering platform.">
     
     <!-- Bootstrap 5 CSS -->
@@ -31,7 +31,13 @@
 <body>
     <!-- Page Loader -->
     <div id="page-loader" class="page-loader">
-        <i data-lucide="shopping-basket" class="loader-basket"></i>
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="loader-basket">
+            <path d="M8.5 20.5H22.5L25 9.5H7.5L5.5 3H2" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10.5" cy="24.5" r="2" fill="var(--color-secondary)"/>
+            <circle cx="20.5" cy="24.5" r="2" fill="var(--color-secondary)"/>
+            <path d="M12 12C12 9 15 6 18 6C18 9 15 12 12 12Z" fill="var(--color-secondary)"/>
+            <path d="M18 6C20 6 22 8 22 10C22 12.5 19 14.5 16 15" stroke="var(--color-secondary)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
         <div class="loader-progress">
             <div class="loader-progress-bar"></div>
         </div>
@@ -41,8 +47,8 @@
     <nav class="navbar navbar-expand-xl navbar-custom">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2"><path d="M4 7H20L18.5 21H5.5L4 7Z" fill="var(--color-primary)" fill-opacity="0.2" stroke="var(--color-primary)" stroke-width="2" stroke-linejoin="round"/><path d="M8 7L12 3L16 7" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="3" fill="var(--color-secondary)"/></svg>
-                <span>RubyBasket</span>
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2"><path d="M8.5 20.5H22.5L25 9.5H7.5L5.5 3H2" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="24.5" r="2" fill="var(--color-secondary)"/><circle cx="20.5" cy="24.5" r="2" fill="var(--color-secondary)"/><path d="M12 12C12 9 15 6 18 6C18 9 15 12 12 12Z" fill="var(--color-secondary)"/><path d="M18 6C20 6 22 8 22 10C22 12.5 19 14.5 16 15" stroke="var(--color-secondary)" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>DailyGrocery</span>
             </a>
             
             <button class="navbar-toggler border-0 shadow-none d-xl-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
@@ -136,7 +142,22 @@
                             <!-- Floating decorative items -->
 
                             
-                            <div class="floating-element" style="position: absolute; bottom: 10%; inset-inline-start: -5%; z-index: 3; animation-delay: 2s;">
+                            <!-- Mobile Badge -->
+                            <div class="floating-element start-50 translate-middle-x d-lg-none" style="position: absolute; bottom: -5%; z-index: 3; animation-delay: 2s; width: max-content;">
+                                <div class="glass-panel p-3 rounded-4 d-flex align-items-center gap-2">
+                                    <i data-lucide="truck" style="color: var(--color-primary)"></i>
+                                    <span class="fw-bold">Fast Delivery</span>
+                                </div>
+                            </div>
+                            <!-- Tablet/1024px Badge -->
+                            <div class="floating-element d-none d-lg-block d-xl-none" style="position: absolute; bottom: 10%; inset-inline-start: 2%; z-index: 3; animation-delay: 2s;">
+                                <div class="glass-panel p-3 rounded-4 d-flex align-items-center gap-2">
+                                    <i data-lucide="truck" style="color: var(--color-primary)"></i>
+                                    <span class="fw-bold">Fast Delivery</span>
+                                </div>
+                            </div>
+                            <!-- Desktop Badge -->
+                            <div class="floating-element d-none d-xl-block" style="position: absolute; bottom: 10%; inset-inline-start: -5%; z-index: 3; animation-delay: 2s;">
                                 <div class="glass-panel p-3 rounded-4 d-flex align-items-center gap-2">
                                     <i data-lucide="truck" style="color: var(--color-primary)"></i>
                                     <span class="fw-bold">Fast Delivery</span>
@@ -213,12 +234,10 @@
         <!-- SECTION 3: WEEKLY DEALS -->
         <section class="deals-section section-padding">
             <div class="container">
-                <div class="d-flex justify-content-between align-items-end mb-5">
-                    <div>
-                        <h2>Weekly Deals</h2>
-                        <p class="mb-0">Grab them before they're gone!</p>
-                    </div>
-                    <div class="d-none d-md-flex align-items-center gap-2 glass-panel px-4 py-2 rounded-pill">
+                <div class="text-center mb-5">
+                    <h2>Weekly Deals</h2>
+                    <p class="mb-3">Grab them before they're gone!</p>
+                    <div class="d-inline-flex align-items-center gap-2 glass-panel px-4 py-2 rounded-pill">
                         <i data-lucide="clock" style="color: var(--color-accent)"></i>
                         <span class="fw-bold">Ends in: 2d 14h 30m</span>
                     </div>
@@ -436,7 +455,28 @@
                     <div class="col-lg-6 order-lg-2 mb-5 mb-lg-0 position-relative text-center">
                         <div class="position-relative">
                             <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=80" alt="Smart Shopping" class="img-fluid rounded-4 shadow-lg">
-                            <div class="glass-panel position-absolute rounded-4 p-3 shadow-glass" style="bottom: -20px; inset-inline-start: -20px; z-index: 2; width: max-content;">
+                            <!-- Mobile Badge -->
+                            <div class="glass-panel position-absolute rounded-4 p-3 shadow-glass start-50 translate-middle-x d-lg-none" style="bottom: -20px; z-index: 2; width: max-content;">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="bg-success rounded-circle p-2 text-white"><i data-lucide="check"></i></div>
+                                    <div>
+                                        <p class="mb-0 fw-bold">Freshness Guaranteed</p>
+                                        <p class="mb-0 small text-muted">Quality checked daily</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Mobile Badge -->
+                            <div class="glass-panel position-absolute rounded-4 p-3 shadow-glass start-50 translate-middle-x d-lg-none" style="bottom: -20px; z-index: 2; width: max-content;">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="bg-success rounded-circle p-2 text-white"><i data-lucide="check"></i></div>
+                                    <div>
+                                        <p class="mb-0 fw-bold">Freshness Guaranteed</p>
+                                        <p class="mb-0 small text-muted">Quality checked daily</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Desktop/Tablet Badge -->
+                            <div class="glass-panel position-absolute rounded-4 p-3 shadow-glass d-none d-lg-block" style="bottom: -20px; inset-inline-start: -20px; z-index: 2; width: max-content;">
                                 <div class="d-flex align-items-center gap-3">
                                     <div class="bg-success rounded-circle p-2 text-white"><i data-lucide="check"></i></div>
                                     <div>
@@ -582,19 +622,19 @@
     <footer class="footer-custom">
         <div class="container">
             <div class="row g-4 mb-5">
-                <div class="col-lg-4 col-md-12 pe-lg-5 mb-4 mb-lg-0">
+                <div class="col-12 col-xl-4 pe-xl-5 mb-4 mb-xl-0 text-center text-xl-start">
                     <a href="index.html" class="footer-logo">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2"><path d="M4 7H20L18.5 21H5.5L4 7Z" fill="var(--color-primary)" fill-opacity="0.2" stroke="var(--color-primary)" stroke-width="2" stroke-linejoin="round"/><path d="M8 7L12 3L16 7" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="14" r="3" fill="var(--color-secondary)"/></svg> RubyBasket
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2"><path d="M8.5 20.5H22.5L25 9.5H7.5L5.5 3H2" stroke="var(--color-primary)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="24.5" r="2" fill="var(--color-secondary)"/><circle cx="20.5" cy="24.5" r="2" fill="var(--color-secondary)"/><path d="M12 12C12 9 15 6 18 6C18 9 15 12 12 12Z" fill="var(--color-secondary)"/><path d="M18 6C20 6 22 8 22 10C22 12.5 19 14.5 16 15" stroke="var(--color-secondary)" stroke-width="1.5" stroke-linecap="round"/></svg> DailyGrocery
                     </a>
                     <p class="text-muted mb-4">Your premium neighborhood supermarket providing fresh groceries with smart, fast delivery to your door.</p>
-                    <div class="social-icons">
+                    <div class="social-icons justify-content-center justify-content-xl-start">
                         <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
                         <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
                         <a href="#" class="social-icon" aria-label="X"><i class="bi bi-twitter-x fs-5"></i></a>
                         <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube fs-5"></i></a>
                     </div>
                 </div>
-                <div class="col-12 col-lg-2 footer-col">
+                <div class="col-12 col-xl-2 footer-col mb-4 mb-xl-0 text-center text-xl-start">
                     <h5>Shop</h5>
                     <ul class="footer-links">
                         <li><a href="#">Fresh Produce</a></li>
@@ -604,7 +644,7 @@
                         <li><a href="#">Weekly Deals</a></li>
                     </ul>
                 </div>
-                <div class="col-12 col-lg-2 footer-col">
+                <div class="col-12 col-xl-2 footer-col mb-4 mb-xl-0 text-center text-xl-start">
                     <h5>Customer Care</h5>
                     <ul class="footer-links">
                         <li><a href="contact.html">Help Center</a></li>
@@ -614,7 +654,7 @@
                         <li><a href="services.html">Services</a></li>
                     </ul>
                 </div>
-                <div class="col-12 col-lg-2 footer-col">
+                <div class="col-12 col-xl-2 footer-col mb-4 mb-xl-0 text-center text-xl-start">
                     <h5>Company</h5>
                     <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
@@ -624,17 +664,17 @@
                         <li><a href="#">Privacy Policy</a></li>
                     </ul>
                 </div>
-                <div class="col-12 col-lg-2 footer-col">
+                <div class="col-12 col-xl-2 footer-col mb-4 mb-xl-0 text-center text-xl-start">
                     <h5>Contact Us</h5>
                     <ul class="footer-links">
-                        <li class="d-flex align-items-center gap-2"><i data-lucide="map-pin" size="16"></i> 123 Market St, NY</li>
-                        <li class="d-flex align-items-center gap-2"><i data-lucide="phone" size="16"></i> +1 234 567 8900</li>
-                        <li class="d-flex align-items-center gap-2"><i data-lucide="mail" size="16"></i> hello@rubybasket.com</li>
+                        <li class="d-flex align-items-center justify-content-center justify-content-xl-start gap-2"><i class="bi bi-geo-alt fs-5"></i> 123 Market St, NY</li>
+                        <li class="d-flex align-items-center justify-content-center justify-content-xl-start gap-2"><i class="bi bi-telephone fs-5"></i> +1 234 567 8900</li>
+                        <li class="d-flex align-items-center justify-content-center justify-content-xl-start gap-2"><i class="bi bi-envelope fs-5"></i> hello@dailygrocery.com</li>
                     </ul>
                 </div>
             </div>
             <div class="border-top border-opacity-10 pt-4 text-center text-muted small">
-                <p>&copy; 2026 RubyBasket Supermarket. All rights reserved.</p>
+                <p>&copy; 2026 DailyGrocery Supermarket. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -651,6 +691,12 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
+
+
+
+
 
 
 
